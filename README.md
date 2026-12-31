@@ -2,7 +2,7 @@
 
 粘贴一列数字，比较各项数据。
 
-**[下载 GBY-Bar Chart v0.1.10（ZIP）](https://github.com/22646998/GBY-Bar-Chart/raw/refs/heads/main/GBY-Bar-Chart-0.1.10.zip)**　·　适用于 macOS 上的 Sketch
+**[下载 GBY-Bar Chart v0.1.10（ZIP）](https://github.com/22646998/GBY-Bar-Chart/releases/download/v0.1.10/GBY-Bar-Chart-0.1.10.zip)**　·　适用于 macOS 上的 Sketch
 
 ![GBY-Bar Chart v0.1.10 的立体柱状图面板与示例](preview.png)
 
